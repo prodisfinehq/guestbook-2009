@@ -1,0 +1,13 @@
+{
+    "name": "prodisfine/guestbook-2009",
+    "description": "A guestbook. A demo for prodisfine.com",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.1",
+        "phpmailer/phpmailer": "5.2.16"
+    },
+    "autoload": {
+        "psr-4": { "Guestbook\\": "src/" }
+    }
+}
